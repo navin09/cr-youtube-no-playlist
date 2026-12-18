@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "เปิดวิดีโอจากเพลย์ลิสต์ YouTube ในแท็บใหม่โดยไม่ต้องเปิดทั้งเพลย์ลิสต์",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "เล่นเฉพาะวิดีโอนี้",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

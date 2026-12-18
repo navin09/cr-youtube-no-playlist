@@ -1,34 +1,29 @@
 const MENU_ID = "youtube-no-playlist@pushme.in";
 
-// Create a context menu item for YouTube playlist links
-chrome.contextMenus.create({
-  title: chrome.i18n.getMessage("menuItemName"),
-  contexts: ['link'],
-  targetUrlPatterns: [
-    "*://www.youtube.com/watch*?*list=*"
-  ],
-  id: MENU_ID
+chrome.runtime.onInstalled.addListener(({ reason }) => {
+  if (reason !== "install" && reason !== "update") return;
+
+  chrome.contextMenus.create({
+    id: MENU_ID,
+    title: chrome.i18n.getMessage("menuItemName"),
+    contexts: ["link"],
+    targetUrlPatterns: [
+      "*://www.youtube.com/watch?list=*",
+      "*://www.youtube.com/watch?*&list=*"
+    ]
+  });
 });
 
-// Add the event listener for the menu item
-chrome.contextMenus.onClicked.addListener(function (info, tab) {
-  if(info.linkUrl) {
-    let newTabProperties = {};
-    // Remove list and index query parameters from url
-    let url = new URL(info.linkUrl);
-    let query = new URLSearchParams(url.search);
-    query.delete("list");
-    query.delete("index");
-    url.search = query.toString();
-    newTabProperties.url = url.href;
-    newTabProperties.active = true;
+chrome.contextMenus.onClicked.addListener((info, tab) => {
+  if (info.menuItemId !== MENU_ID || !info.linkUrl) return;
 
-    // Provide openerTabId if possible
-    if(tab) {
-      newTabProperties.openerTabId = tab.id;
-    }
+  const url = new URL(info.linkUrl);
+  if (!url.searchParams.has("list")) return;
 
-    chrome.tabs.create(newTabProperties);
-  }
+  url.searchParams.delete("list");
+  url.searchParams.delete("index");
+
+  const options = { url: url.href, active: true };
+  if (tab?.id != null) options.openerTabId = tab.id;
+  chrome.tabs.create(options);
 });
-

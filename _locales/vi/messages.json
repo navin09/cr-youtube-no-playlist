@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Mở một video trên YouTube trong thẻ mới mà không mở cả danh sách phát.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Phát riêng video này",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

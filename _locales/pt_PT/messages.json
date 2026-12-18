@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Abra um vídeo do YouTube num novo separador sem abrir a lista de reprodução completa.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Reproduzir vídeo sem a lista de reprodução",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

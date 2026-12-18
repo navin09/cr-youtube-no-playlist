@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "افتح فيديو من قائمة تشغيل على YouTube في علامة تبويب جديدة دون فتح القائمة بأكملها.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "تشغيل الفيديو بدون قائمة التشغيل",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

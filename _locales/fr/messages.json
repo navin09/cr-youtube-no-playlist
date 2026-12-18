@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Ouvrez une vidéo YouTube dans un nouvel onglet sans ouvrir toute la playlist.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Lire la vidéo sans la playlist",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

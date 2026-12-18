@@ -4,11 +4,11 @@
     "description": "Name of the extension"
   },
   "extDescription": {
-    "message": "Open YouTube playlist videos without the playlist in a new tab.",
+    "message": "Open a video from a YouTube playlist in a new tab, without the rest of the playlist.",
     "description": "Description of the extension"
   },
   "menuItemName": {
-    "message": "Play video without playlist",
+    "message": "Play without playlist",
     "description": "Name of the context menu item that this extension creates"
   }
 }

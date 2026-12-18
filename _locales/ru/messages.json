@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Открывайте видео из плейлиста YouTube в новой вкладке без самого плейлиста.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Воспроизвести видео без плейлиста",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

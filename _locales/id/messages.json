@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Buka video YouTube di tab baru tanpa membuka seluruh playlist.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Putar video tanpa playlist",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

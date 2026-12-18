@@ -4,11 +4,11 @@
     "description": "Name der Erweiterung"
   },
   "extDescription": {
-    "message": "Öffnen Sie YouTube -Playlist -Videos ohne die Wiedergabeliste in einer neuen Registerkarte.",
+    "message": "Öffnen Sie einzelne Videos aus einer YouTube-Playlist in einem neuen Tab – ohne die restliche Playlist.",
     "description": "Beschreibung der Erweiterung"
   },
   "menuItemName": {
-    "message": "Video ohne Wiedergabeliste abspielen",
+    "message": "Video ohne Playlist abspielen",
     "description": "Name des Kontextmenüelements, den diese Erweiterung erstellt"
   }
 }

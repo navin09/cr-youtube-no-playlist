@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Open een YouTube-video in een nieuw tabblad zonder de hele afspeellijst te openen.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Video afspelen zonder afspeellijst",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

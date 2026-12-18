@@ -4,11 +4,11 @@
     "description": "拡張機能の名前"
   },
   "extDescription": {
-    "message": "新しいタブにプレイリストなしでYouTubeプレイリストビデオを開きます。",
+    "message": "YouTube の再生リストから、選んだ動画だけを新しいタブで開きます。",
     "description": "拡張機能の説明"
   },
   "menuItemName": {
-    "message": "プレイリストなしでビデオを再生します",
+    "message": "この動画だけを再生",
     "description": "この拡張機能が作成するコンテキストメニュー項目の名前"
   }
 }

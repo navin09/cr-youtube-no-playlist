@@ -4,11 +4,11 @@
     "description": "Nombre de la extensión"
   },
   "extDescription": {
-    "message": "Abra los videos de la lista de reproducción de YouTube sin la lista de reproducción en una nueva pestaña.",
+    "message": "Abre un vídeo de YouTube en una pestaña nueva sin abrir toda la lista de reproducción.",
     "description": "Descripción de la extensión"
   },
   "menuItemName": {
-    "message": "Reproducir video sin lista de reproducción",
+    "message": "Reproducir solo este vídeo",
     "description": "Nombre del elemento del menú contextual que crea esta extensión"
   }
 }

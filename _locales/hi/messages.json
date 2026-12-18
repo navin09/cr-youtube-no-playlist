@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "YouTube पर पूरी प्लेलिस्ट खोले बिना उसका कोई भी वीडियो नए टैब में खोलें।",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "प्लेलिस्ट के बिना वीडियो चलाएँ",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

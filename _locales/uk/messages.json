@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "Відкривайте відео зі списку відтворення YouTube у новій вкладці без самого списку.",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "Відтворити відео без списку відтворення",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}

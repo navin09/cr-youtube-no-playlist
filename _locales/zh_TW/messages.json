@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "YouTube No Playlist!",
+    "description": "Name of the extension"
+  },
+  "extDescription": {
+    "message": "在新分頁中單獨開啟 YouTube 播放清單中的影片，不必開啟整份播放清單。",
+    "description": "Description of the extension"
+  },
+  "menuItemName": {
+    "message": "只播放這部影片",
+    "description": "Name of the context menu item that this extension creates"
+  }
+}
