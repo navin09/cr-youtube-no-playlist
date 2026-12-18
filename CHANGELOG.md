@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1 (unreleased)
+## 1.0.1
 
 - Fixed duplicate context menu registration when Chrome restarts the service worker.
 - Matched the `list` query parameter explicitly so similar names such as `playlist` don't trigger the command.
